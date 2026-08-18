@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Campus Marketplace Mobile App",
+    "category": "mobile",
+    "categoryLabel": "Mobile App (Flutter & Node.js)",
+    "description": "A cross-platform mobile application designed specifically for university students at AUST to buy and sell textbooks, course notes, and gadgets within campus.",
+    "tags": ["Flutter", "Dart", "Node.js", "MongoDB", "REST API"],
+    "icon": "fas fa-store",
+    "color": "from-blue-500 to-indigo-600",
+    "image": ""
+  },
+  {
+    "title": "MERN Stack E-Commerce Platform",
+    "category": "mern",
+    "categoryLabel": "Web App (MERN Stack)",
+    "description": "Full-fledged e-commerce application featuring JWT authentication, product filtering, shopping cart, Redux Toolkit state management, and Stripe payment gateway integration.",
+    "tags": ["React.js", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
+    "icon": "fas fa-shopping-bag",
+    "color": "from-emerald-500 to-teal-600",
+    "image": ""
+  },
+  {
+    "title": "Corporate Agency Website",
+    "category": "wordpress",
+    "categoryLabel": "WordPress / Web Architecture",
+    "description": "Official agency web platform built with custom WordPress elements, dynamic service showcasing, responsive design, fast load speed optimization, and lead capture forms.",
+    "tags": ["WordPress", "Elementor", "Custom CSS", "SEO", "PHP"],
+    "icon": "fas fa-globe",
+    "color": "from-purple-600 to-pink-600",
+    "image": ""
+  },
+  {
+    "title": "Restaurant Management System UI",
+    "category": "other",
+    "categoryLabel": "Desktop Software / Python",
+    "description": "A comprehensive GUI application for restaurant administration—featuring order management, menu customization, table reservations, and automated billing report generation.",
+    "tags": ["Python", "Tkinter/CustomUI", "Data Handling", "Software Engineering"],
+    "icon": "fas fa-utensils",
+    "color": "from-indigo-500 to-purple-600",
+    "image": ""
+  },
+  {
+    "title": "Flutter Cross-Platform Task & Project Planner",
+    "category": "mobile",
+    "categoryLabel": "Mobile App (Flutter)",
+    "description": "A productivity mobile app built in Flutter enabling users to organize daily workflows, set priority levels, sync data locally, and schedule notifications.",
+    "tags": ["Flutter", "Dart", "Provider", "Local Database", "UI/UX"],
+    "icon": "fas fa-tasks",
+    "color": "from-cyan-500 to-blue-600",
+    "image": ""
+  },
+  {
+    "title": "WooCommerce Custom E-Store Portal",
+    "category": "wordpress",
+    "categoryLabel": "WordPress / WooCommerce",
+    "description": "A tailored WooCommerce solution engineered for modern digital storefronts with custom checkout flows, inventory syncing, and automated email notifications.",
+    "tags": ["WordPress", "WooCommerce", "Payment Gateways", "Theme Setup"],
+    "icon": "fas fa-cart-flatbed",
+    "color": "from-amber-500 to-orange-600",
+    "image": ""
+  }
+]
